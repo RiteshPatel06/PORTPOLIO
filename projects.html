@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects | Ritesh Patel Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="page.css">
+
+  <style>
+    /* Per-tech badge colours */
+    .badge-html { background:linear-gradient(135deg,rgba(227,79,38,.45),rgba(227,79,38,.15))!important; border-top-color:rgba(227,79,38,.7)!important; border-left-color:rgba(227,79,38,.5)!important; color:#ff8a65!important; box-shadow:0 4px 16px rgba(227,79,38,.25)!important; }
+    .badge-css  { background:linear-gradient(135deg,rgba(38,116,212,.45),rgba(38,116,212,.15))!important; border-top-color:rgba(38,116,212,.7)!important; border-left-color:rgba(38,116,212,.5)!important; color:#64b5f6!important; box-shadow:0 4px 16px rgba(38,116,212,.25)!important; }
+    .badge-js   { background:linear-gradient(135deg,rgba(241,196,15,.45),rgba(241,196,15,.15))!important; border-top-color:rgba(241,196,15,.7)!important; border-left-color:rgba(241,196,15,.5)!important; color:#ffd54f!important; box-shadow:0 4px 16px rgba(241,196,15,.25)!important; }
+    .badge-react{ background:linear-gradient(135deg,rgba(97,218,251,.4),rgba(97,218,251,.12))!important;  border-top-color:rgba(97,218,251,.7)!important;  border-left-color:rgba(97,218,251,.5)!important;  color:#61dafb!important; box-shadow:0 4px 16px rgba(97,218,251,.25)!important; }
+    .badge-cpp  { background:linear-gradient(135deg,rgba(0,89,179,.45),rgba(0,89,179,.15))!important;    border-top-color:rgba(0,89,179,.7)!important;    border-left-color:rgba(0,89,179,.5)!important;    color:#90caf9!important; box-shadow:0 4px 16px rgba(0,89,179,.25)!important; }
+
+    /* View Project button 3D pop */
+    .btn-primary {
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease !important;
+    }
+    .project-card:hover .btn-primary {
+      transform: translateZ(28px) translateY(-2px) !important;
+      box-shadow: 0 12px 30px rgba(124,92,255,0.5) !important;
+    }
+
+    /* section label */
+    .section-label {
+      text-align: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(47,224,177,0.7);
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="fade-in-up">
+    <!-- <h1 id="heading">PORTPOLIO</h1> -->
+    <nav id="navbar" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div id="tagline">Student &amp; Aspiring Web Developer</div>
+  </header>
+
+  <main class="container fade-in-up delay-1" style="max-width:1100px;">
+    <div style="text-align:center; margin-bottom:30px;" class="reveal-3d">
+      <div class="section-label">My Work</div>
+      <h2 style="font-size:2.2rem; margin-bottom:10px;">Portfolio Highlights</h2>
+      <p style="font-size:1.1rem;">A collection of my recent academic and personal projects.</p>
+    </div>
+
+    <div class="grid-layout" id="projects-grid" aria-live="polite">
+      <div class="project-card reveal-3d" data-state="loading" style="grid-column:1/-1; justify-content:center; text-align:center; min-height:220px;">
+        <h3>Loading projects...</h3>
+        <p>Fetching the latest public repositories from GitHub.</p>
+        <div class="skills-container" style="justify-content:center; margin-bottom:20px;">
+          <span class="skill-badge badge-js">GitHub API</span>
+          <span class="skill-badge badge-css">Live Data</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="tilt3d.js"></script>
+  <script src="projects.js"></script>
+</body>
+</html>
