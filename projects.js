@@ -1,10 +1,10 @@
 (function () {
   'use strict';
 
-  const GITHUB_USERNAME = 'Ritesh6131uxjebwbzhd';
+  const GITHUB_USERNAME = 'RiteshPatel06';
   const REPOS_ENDPOINT = `https://api.github.com/users/${GITHUB_USERNAME}/repos`;
-  const LIVE_DEMO_BASE = 'https://ritesh6131uxjebwbzhd.github.io';
-  const IGNORED_REPOS = new Set(['portpolio', 'ritesh6131uxjebwbzhd']);
+  const LIVE_DEMO_BASE = 'https://RiteshPatel06.github.io';
+  const IGNORED_REPOS = new Set(['portpolio', 'RiteshPatel06']);
 
   const grid = document.getElementById('projects-grid');
 
