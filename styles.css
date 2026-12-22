@@ -34,6 +34,7 @@ body {
   color: var(--text);
   font-family: 'Outfit', sans-serif;
   background: transparent;
+  background-color: #080d25;
   overflow-x: hidden;
 }
 
@@ -1004,4 +1005,8 @@ table tr:nth-child(even) td {
   .flip-card   { transition: none !important; }
   .reveal-3d   { opacity: 1 !important; transform: none !important; transition: none !important; }
   .skill-badge:hover { transform: none !important; }
+}
+html{
+  background-color: #080d25;
+  min-height: 100%;
 }
